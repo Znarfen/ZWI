@@ -1,0 +1,56 @@
+
+:root {
+    --primary-color: rgb(37, 37, 37);
+    --secondary-color: rgb(199, 199, 199);
+    --outline-color: rgb(150, 150, 150);
+    --background-color: rgb(48, 48, 48);
+    --selected-color: rgb(136, 138, 54);
+
+    --maxwidth: 1500px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(45deg, rgb(100, 0, 0), rgb(10, 0, 100), rgb(0, 116, 0)) no-repeat fixed;
+    background-size: cover;
+    color: var(--secondary-color);
+}
+
+p, h1, h2, h3, h4, h5, h6, button {
+    padding: 0;
+    margin: 5px;
+    font-weight: bold;  
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.2rem;
+}
+
+img {
+    margin: 0;
+    padding: 0;
+}
+
+button { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--secondary-color);
+    font-size: 0.8em;
+
+    padding: 4px;
+    border: 2px var(--outline-color) dashed;
+    background-color: var(--background-color);
+}
+
+button:hover {
+    background-color: var(--selected-color);
+    cursor: pointer;
+}
+
+@media (max-width: 1500px) {
+    p, h1, h2, h3, h4, h5, h6 {
+        font-size: 1rem;
+    }
+}

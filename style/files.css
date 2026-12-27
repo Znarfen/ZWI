@@ -1,0 +1,49 @@
+.files {
+    padding: 20px;
+    padding-top: 5px;
+    width: calc(100vw - 502px);
+}
+
+.files button {
+    margin-bottom: 20px;
+}
+
+.file-system {
+    margin-top: 20px;
+    width: calc(50vw - 60px);
+}
+
+.file-element {
+    background-color: var(--background-color);
+    padding: 2px;
+    margin: 7px;
+    border: 2px dashed var(--outline-color);
+
+    display: flex;
+}
+
+.file-element:hover {
+    background-color: var(--selected-color);
+    cursor: pointer;
+}
+
+.file-path {
+    display: flex;
+}
+
+.file-path p {
+    margin: 0;
+}
+
+.file-path p:hover {
+    color: var(--selected-color);
+    cursor: pointer;
+}
+
+@media (max-width: 1500px) {
+
+    .file-system {
+        width: calc(100vw - 40px);
+    }
+    
+}
